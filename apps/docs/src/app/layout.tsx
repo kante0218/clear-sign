@@ -12,12 +12,12 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL('https://docs.documenso.com'),
   title: {
-    template: '%s | Documenso Docs',
-    default: 'Documenso Docs',
+    template: '%s | clear sign Docs',
+    default: 'clear sign Docs',
   },
-  description: 'The official documentation for Documenso, the open-source document signing platform.',
+  description: 'The official documentation for clear sign, the open-source document signing platform.',
   openGraph: {
-    siteName: 'Documenso Docs',
+    siteName: 'clear sign Docs',
     type: 'website',
   },
   twitter: {

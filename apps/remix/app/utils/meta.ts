@@ -3,11 +3,11 @@ import { i18n, type MessageDescriptor } from '@lingui/core';
 
 export const appMetaTags = (title?: MessageDescriptor) => {
   const description =
-    'Join Documenso, the open signing infrastructure, and get a 10x better signing experience. Pricing starts at $30/mo. forever! Sign in now and enjoy a faster, smarter, and more beautiful document signing process. Integrates with your favorite tools, customizable, and expandable. Support our mission and become a part of our open-source community.';
+    'clear sign は、契約書をオンラインで安全に締結できる無料のクラウド電子契約サービスです。立会人型の電子署名で、印刷・郵送・押印の手間をゼロに。日本語対応・シンプルな操作で、誰でもすぐに契約業務をデジタル化できます。';
 
   return [
     {
-      title: title ? `${i18n._(title)} - Documenso` : 'Documenso',
+      title: title ? `${i18n._(title)} - clear sign` : 'clear sign - 無料のクラウド電子契約',
     },
     {
       name: 'description',
@@ -16,11 +16,11 @@ export const appMetaTags = (title?: MessageDescriptor) => {
     {
       name: 'keywords',
       content:
-        'Documenso, open source, DocuSign alternative, document signing, open signing infrastructure, open-source community, fast signing, beautiful signing, smart templates',
+        'clear sign, 電子契約, 電子署名, 無料, クラウドサイン 代替, 契約書, オンライン契約, 立会人型, ペーパーレス, 電子帳簿保存法',
     },
     {
       name: 'author',
-      content: 'Documenso, Inc.',
+      content: 'clear AI株式会社',
     },
     {
       name: 'robots',
@@ -28,7 +28,7 @@ export const appMetaTags = (title?: MessageDescriptor) => {
     },
     {
       property: 'og:title',
-      content: 'Documenso - The Open Source DocuSign Alternative',
+      content: 'clear sign - 無料のクラウド電子契約',
     },
     {
       property: 'og:description',
@@ -48,7 +48,7 @@ export const appMetaTags = (title?: MessageDescriptor) => {
     },
     {
       name: 'twitter:site',
-      content: '@documenso',
+      content: '@clearai_jp',
     },
     {
       name: 'twitter:description',
